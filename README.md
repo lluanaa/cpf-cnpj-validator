@@ -1,6 +1,6 @@
 # cpf-cnpj-validator
 
-A Go package for validating Brazilian CPF and CNPJ documents, including the new **alphanumeric** CNPJ format defined by [Nota Técnica Conjunta COCAD/SUARA/RFB nº 49/2024](https://www.gov.br/receitafederal/).
+A Go package for validating Brazilian CPF and CNPJ documents, including the new **alphanumeric** CNPJ format defined by [Nota Técnica Conjunta COCAD/SUARA/RFB nº 49/2024](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico).
 
 ## Why
 
