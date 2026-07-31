@@ -1,5 +1,9 @@
 # cpf-cnpj-validator
 
+![License](https://img.shields.io/github/license/lluanaa/cpf-cnpj-validator)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
+
 A Go package for validating Brazilian CPF and CNPJ documents, including the new **alphanumeric** CNPJ format defined by [Nota Técnica Conjunta COCAD/SUARA/RFB nº 49/2024](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico).
 
 ## Why
